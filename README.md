@@ -42,7 +42,7 @@ Any questions or inqueries are welcomed at [issues in this repository](https://g
 - Paper: [Abdelhack and Kamitani (2018) Sharpening of Hierarchical Visual Feature Representations of Blurred Images. *eNeuro*.](http://www.eneuro.org/content/5/3/ENEURO.0443-17.2018)
 - Data
     - Raw fMRI data: [OpenNeuro](https://openneuro.org/datasets/ds003661)
-    - Preprocessed fMRI and image features: [Brainliner](http://brainliner.jp/data/brainliner/Blur_Image_Sharpening)
+    - Preprocessed fMRI data: [OpenNeuro](https://openneuro.org/datasets/ds003661) (in `derivatives/preproc-spm`)
 - Code: [GitHub](https://github.com/KamitaniLab/BlurImageSharpening)
 
 ## Blur Image Misrecognition
@@ -61,7 +61,7 @@ Any questions or inqueries are welcomed at [issues in this repository](https://g
 ## Human dream decoding
 
 - Paper: [Horikawa, Tamaki, Miyawaki, and Kamitani (2013) Neural Decoding of Visual Imagery During Sleep. *Science*.](https://science.sciencemag.org/content/340/6132/639)
-- Data: [Brainliner](http://brainliner.jp/data/brainliner/Human_Dream_Decoding)
+- Preprocessed fMRI data: [figshare](https://doi.org/10.6084/m9.figshare.30284458)
 - Code: [GitHub](https://github.com/KamitaniLab/HumanDreamDecoding)
 
 ## The neural representation of visually evoked emotion is high-dimensional, categorical, and distributed across transmodal brain regions
@@ -75,10 +75,10 @@ Any questions or inqueries are welcomed at [issues in this repository](https://g
 ## Position decoding
 
 - Paper: [Majima, Sukhanov, Horikawa, and Kamitani (2017) Position Information Encoded by Population Activity in Hierarchical Visual Areas. *eNeuro*.](http://www.eneuro.org/content/4/2/ENEURO.0268-16.2017)
-- Data: [Brainliner](http://brainliner.jp/data/brainliner/Position_Decoding)
+- Data: BrainLiner has been shut down. The data are being prepared for re-release; please contact <kamitanilab@gmail.com>.
 - Code: [GitHub](https://github.com/KamitaniLab/PositionDecoding)
 
 ## Visual Image Reconstruction
 
 - Paper: [Miyawaki, Uchida, Yamashita, Sato, Morito, Tanabe, Sadato, and Kamitani (2008) Visual Image Reconstruction from Human Brain Activity using a Combination of Multiscale Local Image Decoders. *Neuron*.](https://www.cell.com/neuron/fulltext/S0896-6273(08)00958-6)
-- Data and code: [Brainliner](http://brainliner.jp/data/brainliner/Visual_Image_Reconstruction)
+- Raw fMRI data: [OpenNeuro](https://openneuro.org/datasets/ds000255)
